@@ -292,7 +292,7 @@ const steps = [
     visual: terminalMock(
       'python setup.py',
       '✓ 토큰 검증 완료\\n✓ MCP 등록 완료\\n✓ Claude Code 재시작 후 사용 가능',
-      '"내 Notion 태스크 보여줘" 동작하면 완료'
+      '"내 Notion에 항목 하나 만들어줘"가 동작하면 완료'
     ),
     blocks:[
       {h:'1️⃣ 통합 토큰 발급', kind:'ol', items:[
@@ -301,7 +301,7 @@ const steps = [
         '연동할 페이지/DB에서 ··· → 연결 → 통합 추가'
       ]},
       {h:'2️⃣ MCP 등록', kind:'code', text:'Claude Code 설정에 Notion MCP 추가 → 토큰 입력\n(공식 안내: developers.notion.com/docs/mcp)'},
-      {h:'3️⃣ 확인', kind:'code', text:'"내 Notion 할 일 보여줘"'},
+      {h:'3️⃣ 확인', kind:'code', text:'"내 Notion에 Claude Code 연결 성공 항목 하나 만들어줘" → 항목 1개 생기면 OK'},
       {h:'🔒 보안', kind:'fail', text:'토큰은 <b>비밀번호와 동일</b> — GitHub·메신저에 공유 절대 X'}
     ]
   },
